@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="keywords" content="Sign up form">
+    <meta name="description" content="user form, sign in or sign up form">
+    <meta name="author" content="Naeem Chowdhury">
+    <title>Class 03</title>
+</head>
+<body>
+    <main>
+        <form action="">
+            <fieldset>
+                <legend>Your address</legend>
+            <label for="fname">First Name:</label>
+            <input type="text" name="fname" id="fname"> <br /> <br />
+            <label for="lname">Last Name:</label>
+            <input type="text" name="lname" id="lname"> <br /> <br />
+            <label for="street">Street:</label>
+            <input type="text" name="street" id="street"> <br /> <br />
+            <label for="city">City:</label>
+            <input type="text" name="city" id="city">
+            </fieldset>
+            <fieldset>
+                <legend>Additional details</legend>
+                <label for="biography">Biography:</label>
+                <textarea name="biography" id="biography"></textarea> <br /> <br />
+                <label for="iamge">Image:</label>
+                <input type="file" name="iamge" id="iamge" accept=".png,.jpg,.pdf"> <br /> <br />
+                <label for="age">Age:</label>
+                <input type="number" name="age" id="age" min="0" max="9" placeholder="0 to 9">
+            </fieldset>
+            <fieldset>
+                <legend>Interest</legend>
+                <label for="hobbies">Hobbies:</label>
+                <input type="checkbox" name="playing-soccer" id="playing-soccer">
+                <label for="playing-soccer">Playing soccer</label> 
+                <input type="checkbox" name="dancing" id="dancing">
+                <label for="dancing">Dancing</label> 
+                <input type="checkbox" name="gardening" id="gardening">
+                <label for="gardening">Gardening</label> 
+                <input type="checkbox" name="watching movie" id="watching movie">
+                <label for="watching movie">Watching movie</label> <br /> <br />
+                <label for="favourite-color">Favourite color:</label>
+                <input type="color" name="favourite-color" id="favourite-color" value="#ff8000"> <br /> <br />
+                <label for="cat">Favourite cat:</label>
+                <input list="favourite-cats" name="cat" id="cat">
+                <datalist id="favourite-cats">
+                    <option value="American Shorthair"></option>
+                    <option value="Ragdoll"></option>
+                    <option value="Russian Blue"></option>
+                    <option value="Bombay"></option>
+                    <option value="Siamese"></option>
+                </datalist> <br /> <br />
+                <label for="transport">Favourite public transport:</label>
+                <select name="transport" id="transport">
+                    <option value="" selected disabled></option>
+                    <option value="bus">Bus</option>
+                    <option value="trolleybuses">Trolleybuses</option>
+                    <option value="minibuses">Minibuses</option>
+                    <option value="train">Train</option>
+                    <option value="metro">Metro</option>
+                    <option value="monorail">Monorail</option>
+                    <option value="ferries:">Ferries</option>
+                </select> <br /> <br />
+                
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+
+
+
+            </fieldset>
+
+        </form>
+    </main>
+</body>
+</html>
